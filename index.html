@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharvin Jadhav | Portfolio</title>
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Internal CSS (Strict Requirement: Within style tags for specific component tweaks) -->
+    <style>
+        .hero-title {
+            font-weight: 700;
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .hero-subtitle {
+            font-weight: 300;
+            font-size: 1.5rem;
+            color: #94a3b8;
+            margin-bottom: 2rem;
+        }
+
+        .resume-btn {
+            padding: 12px 30px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+
+        /* Table Customization for Internal CSS demo */
+        .custom-table {
+            background-color: #1e293b;
+            color: #e2e8f0;
+        }
+        .custom-table th {
+            background-color: #0f172a;
+            color: #38bdf8;
+            border-bottom: 2px solid #38bdf8;
+        }
+        .custom-table td {
+            border-color: #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar with Dropdown (Strict Requirement) -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">SJ</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            More
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#skills">Skills</a></li>
+                            <li><a class="dropdown-item" href="#contact">Contact</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <!-- Inline CSS (Strict Requirement: Used on heading) -->
+            <h1 class="hero-title" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">Sharvin Bhupesh Jadhav</h1>
+            <p class="hero-subtitle">Tech Enthusiast | Problem Solver | FSD Developer</p>
+            <a href="resume.pdf" target="_blank" class="btn btn-primary resume-btn">View Resume</a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <h2>About Me</h2>
+                    <!-- Box Model Demonstration Class -->
+                    <div class="box-model-demo">
+                        <p class="lead mb-4">
+                            Hello! I'm a passionate developer based in <strong>Pune</strong>, currently exploring the depths of Full Stack Development.
+                            I love building clean, modern web applications that solve real-world problems.
+                        </p>
+                        <div class="row text-start mt-4">
+                            <div class="col-md-6 mb-2">
+                                <strong>Roll No:</strong> 4
+                            </div>
+                            <div class="col-md-6 mb-2">
+                                <strong>PRN:</strong> 1032233705
+                            </div>
+                            <div class="col-md-6 mb-2">
+                                <strong>Batch:</strong> F1
+                            </div>
+                            <div class="col-md-6 mb-2">
+                                <strong>Panel:</strong> F
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section (Tables) -->
+    <section id="education" class="section-padding" style="background-color: #0b1120;">
+        <div class="container">
+            <h2 class="text-center">Academic Profile</h2>
+            <div class="table-responsive mt-4">
+                <table class="table custom-table table-hover text-center">
+                    <thead>
+                        <tr>
+                            <th>Degree</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Grade/CGPA</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>B.Tech (CSE)</td>
+                            <td>MIT-WPU, Pune</td>
+                            <td>2023 - Present</td>
+                            <td>8.5</td>
+                        </tr>
+                        <tr>
+                            <td>12th Grade (HSC)</td>
+                            <td>Sample Junior College</td>
+                            <td>2023</td>
+                            <td>90%</td>
+                        </tr>
+                        <tr>
+                            <td>10th Grade (SSC)</td>
+                            <td>Sample High School</td>
+                            <td>2021</td>
+                            <td>92%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section (Lists) -->
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <h2 class="text-center">Technical Skills</h2>
+            <div class="row mt-4">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-primary mb-3">Core Technologies</h4>
+                            <ul>
+                                <li>HTML5 & CSS3</li>
+                                <li>JavaScript (ES6+)</li>
+                                <li>Python</li>
+                                <li>Java</li>
+                                <li>SQL</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-info mb-3">Frameworks & Tools</h4>
+                            <ul>
+                                <li>Bootstrap 5</li>
+                                <li>React.js</li>
+                                <li>Git & GitHub</li>
+                                <li>VS Code</li>
+                                <li>Figma</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Form) -->
+    <section id="contact" class="section-padding" style="background-color: #0b1120;">
+        <div class="container">
+            <h2 class="text-center">Get In Touch</h2>
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-8 col-lg-6">
+                    <div class="card p-4">
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Your Message..." required></textarea>
+                            </div>
+                            <!-- Inline CSS for button specific tweak -->
+                            <button type="submit" class="btn btn-primary w-100" style="background-color: #38bdf8; border: none; color: #020617; font-weight: bold;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Sharvin Bhupesh Jadhav. All Rights Reserved.</p>
+            <small class="text-muted">Designed for FSD Lab Project 1</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

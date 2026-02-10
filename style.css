@@ -1,0 +1,111 @@
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a; /* Deep Blue/Grey - Tech Vibe */
+    color: #e2e8f0;
+}
+
+/* Tag Selector */
+h2 {
+    color: #38bdf8; /* Light Blue */
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+/* Class Selector */
+.section-padding {
+    padding: 60px 0;
+}
+
+/* ID Selector */
+#hero {
+    /* Position Property (Strict Requirement) */
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center; /* Center vertically */
+    justify-content: center; /* Center horizontally */
+    text-align: center;
+    /* Background Image (Strict Requirement) */
+    background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('images/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Box Model Demonstration (Border, Margin, Padding) */
+.box-model-demo {
+    border: 2px solid #38bdf8; /* Border */
+    margin: 20px auto;         /* Margin */
+    padding: 30px;             /* Padding */
+    background-color: #1e293b;
+    border-radius: 10px;
+    max-width: 800px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Card Customization */
+.card {
+    background-color: #1e293b; /* Darker card bg */
+    border: none;
+    color: #e2e8f0;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(56, 189, 248, 0.2);
+}
+
+/* Form Styles */
+.form-control {
+    background-color: #334155;
+    border: 1px solid #475569;
+    color: #fff;
+}
+
+.form-control:focus {
+    background-color: #334155;
+    color: #fff;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.25);
+}
+
+/* Navbar Customization */
+.navbar {
+    background-color: rgba(15, 23, 42, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #334155;
+}
+
+.navbar-brand, .nav-link {
+    color: #e2e8f0 !important;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+.dropdown-menu {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+}
+
+.dropdown-item {
+    color: #e2e8f0;
+}
+
+.dropdown-item:hover {
+    background-color: #334155;
+    color: #38bdf8;
+}
+
+/* Footer */
+footer {
+    background-color: #020617;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid #334155;
+}
